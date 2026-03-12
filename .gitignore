@@ -6,3 +6,6 @@ temp_uploads/
 node_modules/
 dist/
 .DS_Store
+.parse_cache/
+.vector_store.pkl
+.response_cache.pkl
